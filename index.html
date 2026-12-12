@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Український Легіон — кріплення для сантехнічних систем від виробника</title>
+<meta name="description" content="Український Легіон — 25 років у сфері. Надійні кріплення для сантехнічних систем водопостачання, каналізації, радіаторів опалення та колекторних шаф від виробника.">
+<meta name="theme-color" content="#0a2540">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 56 13v18c0 15-10 25-24 29C18 56 8 46 8 31V13z' fill='%230a2540'/%3E%3Cpath d='M20 34l12-12 12 12-4 4-8-8-8 8z' fill='%23f2b705'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a2540; --navy2:#0f3560; --blue:#1b5aa5; --gold:#f2b705; --gold-d:#c99500;
+  --bg:#f5f7fa; --card:#fff; --ink:#142133; --muted:#5a6779; --line:#e1e6ed;
+  --wa:#25d366; --tg:#229ed9; --vb:#7360f2; --call:#0f3560;
+  --r:18px; --shadow:0 10px 30px -12px rgba(10,37,64,.25);
+  --f-body:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --f-head:'Unbounded','Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--f-body);color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(10,37,64,.96);backdrop-filter:blur(8px);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-family:var(--f-head);font-size:15px;letter-spacing:.02em;line-height:1.15;font-weight:700}
+.brand small{display:block;font:600 11px var(--f-body);color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.nav{margin-left:auto;display:flex;gap:6px}
+.nav a{padding:9px 14px;border-radius:99px;text-decoration:none;font-weight:600;font-size:14px;color:#cfdbea}
+.nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.top .tel{background:var(--gold);color:#241a00;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:99px;font-size:14px;white-space:nowrap}
+.top .tel:hover{background:#ffc82a}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#15508f 100%);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(600px 300px at 85% 10%,rgba(242,183,5,.22),transparent 60%),
+  repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 26px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding:72px 0 84px}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(242,183,5,.14);border:1px solid rgba(242,183,5,.5);color:#ffd45a;padding:8px 16px 8px 10px;border-radius:99px;font-weight:700;font-size:14px}
+.badge i{background:var(--gold);color:#241a00;font-style:normal;font-family:var(--f-head);font-weight:700;padding:3px 10px;border-radius:99px;font-size:13px}
+h1{font-family:var(--f-head);font-weight:700;font-size:clamp(34px,5.6vw,64px);line-height:1.04;margin:22px 0 18px;letter-spacing:-.02em}
+h1 span{color:var(--gold)}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);max-width:560px;color:#d3e0ef;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:14px;font-weight:800;text-decoration:none;font-size:15px;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:.18s}
+.btn.gold{background:var(--gold);color:#241a00}.btn.gold:hover{background:#ffc82a;transform:translateY(-2px)}
+.btn.ghost{border-color:rgba(255,255,255,.35);color:#fff}.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.stats{display:grid;grid-template-columns:repeat(3,auto);gap:12px 36px;margin-top:40px;justify-content:start}
+.stats b{display:block;font-family:var(--f-head);font-size:28px;color:var(--gold);line-height:1}
+.stats span{font-size:13px;color:#b9cade}
+.collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;min-width:0;padding-bottom:20px}
+.collage a{position:relative;display:block;aspect-ratio:1;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 16px 34px -16px rgba(0,0,0,.6);transition:.2s;text-decoration:none}
+.collage a:nth-child(3n+2){transform:translateY(20px)}
+.collage a:hover{transform:translateY(-4px) scale(1.04);z-index:2}
+.collage a:nth-child(3n+2):hover{transform:translateY(16px) scale(1.04)}
+.collage img{position:absolute;inset:10px 10px 26px;width:calc(100% - 20px);height:calc(100% - 36px);object-fit:contain;mix-blend-mode:multiply}
+.collage span{position:absolute;left:0;right:0;bottom:0;padding:5px 6px;background:var(--navy);color:#fff;font:700 10.5px var(--f-body);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.collage-cap{grid-column:1/-1;text-align:center;color:#b9cade;font-size:13px;margin-top:14px}
+
+/* about strip */
+.strip{background:#fff;border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:26px 0}
+.strip div{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.strip svg{flex:none;width:30px;height:30px;color:var(--blue)}
+.strip b{display:block;color:var(--ink);font-size:15px}
+
+/* index */
+section.block{padding:64px 0 8px}
+.eyebrow{font:800 12px var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+h2.sec{font-family:var(--f-head);font-size:clamp(24px,3.2vw,36px);margin:8px 0 12px;letter-spacing:-.015em;line-height:1.15}
+.sub{color:var(--muted);max-width:720px;margin:0 0 28px}
+.index{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.index a{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:.18s}
+.index a:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--gold)}
+.index .th{height:86px;display:grid;place-items:center;border-radius:10px;background:#f1f4f8}
+.index .th img{width:100%;height:76px;object-fit:contain;mix-blend-mode:multiply}
+.index em{font:700 12px var(--f-head);color:var(--gold-d);font-style:normal}
+.index b{font-size:14px;line-height:1.3}
+.index .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+.index .meta strong{color:var(--navy);font-size:14px;font-weight:800}
+
+/* category */
+.cat{padding:56px 0 8px}
+.cat-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:22px}
+.num{font-family:var(--f-head);font-weight:700;font-size:clamp(44px,6vw,72px);line-height:.9;color:transparent;-webkit-text-stroke:2px var(--gold);flex:none}
+.cat-head h2{font-family:var(--f-head);font-size:clamp(20px,2.6vw,30px);margin:0 0 6px;line-height:1.2}
+.cat-head p{margin:0;color:var(--muted);max-width:760px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:20px}
+.gallery.one{grid-template-columns:minmax(0,520px)}
+.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.shot .ph{aspect-ratio:4/3;padding:18px;background:#fff;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.shot figcaption{padding:11px 16px;border-top:1px solid var(--line);font-weight:700;font-size:14px;background:#fafbfd}
+.note{display:flex;gap:10px;align-items:center;background:#fff8e1;border:1px solid #f5dc86;color:#6a5200;padding:11px 16px;border-radius:12px;font-size:14px;font-weight:600;margin-bottom:16px}
+.note svg{width:20px;height:20px;flex:none}
+.tablebox{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+thead th{background:var(--navy);color:#fff;text-align:left;font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;padding:14px 16px;white-space:nowrap}
+th.r,td.r{text-align:right}
+tbody tr{transition:background .12s}
+tbody tr:nth-child(even){background:#f8fafc}
+tbody tr:hover{background:#fff6d6}
+td{padding:11px 16px;border-top:1px solid var(--line);vertical-align:middle}
+td.idx{color:var(--muted);width:44px;font-weight:700}
+td.nm{font-weight:700}
+td.pr{font-weight:800;color:var(--navy);white-space:nowrap}
+td.pr small{font-weight:600;color:var(--muted)}
+.thumb{width:48px;height:48px;border-radius:10px;background:#f1f4f8;display:grid;place-items:center;overflow:hidden}
+.thumb img{max-width:40px;max-height:40px;object-fit:contain;mix-blend-mode:multiply}
+td.more{text-align:right;width:120px}
+.vat{font-size:13px;color:var(--muted);padding:10px 16px;border-top:1px solid var(--line);background:#fafbfd}
+
+/* product descriptions */
+.descs{margin-top:22px}
+.descs h3{font-family:var(--f-head);font-size:17px;margin:0 0 4px}
+.descs>p{margin:0 0 12px;color:var(--muted);font-size:14px}
+details.p{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;overflow:hidden;scroll-margin-top:84px}
+details.p[open]{border-color:var(--gold);box-shadow:var(--shadow)}
+details.p summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 16px;font-weight:700}
+details.p summary::-webkit-details-marker{display:none}
+details.p summary .t{flex:1;min-width:0}
+details.p summary .pp{color:var(--navy);font-weight:800;white-space:nowrap}
+details.p summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;background:#e9f1fb;color:var(--blue);display:grid;place-items:center;font-size:20px;line-height:1}
+details.p[open] summary::after{content:"−";background:var(--gold);color:#241a00}
+.pbody{display:grid;grid-template-columns:240px 1fr;gap:22px;padding:6px 18px 20px;border-top:1px solid var(--line);padding-top:18px}
+.pbody .pi{background:#f1f4f8;border-radius:14px;height:220px;padding:14px;position:relative;overflow:hidden}
+.pbody .pi img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain;mix-blend-mode:multiply}
+.pbody p{margin:0 0 10px;color:var(--muted);font-size:15px}
+.pbody .price{font-size:24px}
+.sizes a{font:700 12.5px var(--f-body);border:1px solid var(--line);background:#fff;padding:6px 10px;border-radius:9px;text-decoration:none}
+.sizes a:hover{border-color:var(--blue)}
+.sizes a.cur{background:var(--navy);color:#fff;border-color:var(--navy)}
+.more a{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:800;color:var(--blue);background:#e9f1fb;padding:7px 12px;border-radius:99px;white-space:nowrap;text-decoration:none}
+tr:hover .more a{background:var(--gold);color:#241a00}
+@media (max-width:680px){.pbody{grid-template-columns:1fr}.pbody .pi{height:190px}details.p summary .pp{display:none}}
+/* modal (unused) */
+dialog{border:0;padding:0;border-radius:24px;width:min(880px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-shadow:0 40px 90px -20px rgba(0,0,0,.55);color:var(--ink)}
+dialog::backdrop{background:rgba(6,20,38,.66);backdrop-filter:blur(3px)}
+.m-grid{display:grid;grid-template-columns:.9fr 1.1fr}
+.m-img{background:#f1f4f8;display:grid;place-items:center;padding:28px;min-height:280px}
+.m-img img{width:100%;max-height:340px;object-fit:contain;mix-blend-mode:multiply}
+.m-body{padding:30px 30px 26px;position:relative}
+.m-body .tag{font:800 11px var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.m-body h3{font-family:var(--f-head);font-size:20px;line-height:1.25;margin:6px 28px 10px 0}
+.m-body p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.close{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:#eef2f7;font-size:22px;cursor:pointer;line-height:1}
+.close:hover{background:var(--gold)}
+.price{font-family:var(--f-head);font-size:30px;font-weight:700;color:var(--navy);margin:0 0 2px}
+.price small{font:600 13px var(--f-body);color:var(--muted)}
+dl.spec{margin:14px 0;display:grid;grid-template-columns:auto 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+dl.spec dt,dl.spec dd{margin:0;padding:8px 14px;border-bottom:1px solid var(--line)}
+dl.spec dt{background:#f8fafc;color:var(--muted);font-weight:600}
+dl.spec dd{font-weight:700;text-align:right}
+dl.spec dt:nth-last-of-type(1),dl.spec dd:last-of-type{border-bottom:0}
+.grid-t{font:800 12px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.sizes{display:flex;flex-wrap:wrap;gap:6px}
+.sizes button{font:700 12.5px var(--f-body);border:1px solid var(--line);background:#fff;padding:6px 10px;border-radius:9px;cursor:pointer;color:var(--ink)}
+.sizes button:hover{border-color:var(--blue)}
+.sizes button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.m-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.m-cta a{flex:1 1 auto;text-align:center;text-decoration:none;font-weight:800;font-size:14px;color:#fff;padding:11px 14px;border-radius:12px}
+.m-cta .c1{background:var(--call)}.m-cta .c2{background:var(--wa)}.m-cta .c3{background:var(--tg)}.m-cta .c4{background:var(--vb)}
+
+/* footer */
+footer{margin-top:0;background:var(--navy);color:#cfdbea}
+footer .wrap{padding:54px 0 28px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.person{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:26px}
+.person small{font:800 11.5px var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.person h3{font-family:var(--f-head);color:#fff;font-size:21px;margin:8px 0 14px;line-height:1.2}
+.person a{display:inline-block;color:#fff;font-weight:800;font-size:19px;text-decoration:none;border-bottom:2px solid var(--gold)}
+.person .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.person .row a{font-size:13px;border:0;background:rgba(255,255,255,.12);padding:8px 14px;border-radius:10px}
+.person .row a:hover{background:var(--gold);color:#241a00}
+.copy{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;color:#8fa6c0}
+
+/* floating contacts */
+.float{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.float .lbl{writing-mode:vertical-rl;transform:rotate(180deg);align-self:center;font:800 10.5px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--navy);background:var(--gold);padding:10px 5px;border-radius:99px;margin-bottom:2px}
+.float a{position:relative;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 10px 22px -6px rgba(0,0,0,.45);transition:.18s;text-decoration:none}
+.float a:hover{transform:scale(1.1) translateX(-4px)}
+.float a svg{width:26px;height:26px}
+.float a span{position:absolute;right:62px;background:#0a2540;color:#fff;font:700 13px var(--f-body);padding:6px 11px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transform:translateX(6px);transition:.15s}
+.float a:hover span,.float a:focus-visible span{opacity:1;transform:none}
+.f-call{background:var(--call)}.f-wa{background:var(--wa)}.f-tg{background:var(--tg)}.f-vb{background:var(--vb)}
+
+/* steps & CTA */
+.steps{padding-bottom:0}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.st{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
+.st i{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--navy);color:var(--gold);font:700 18px var(--f-head);font-style:normal;margin-bottom:14px}
+.st b{display:block;font-size:17px;margin-bottom:6px}.st span{color:var(--muted);font-size:14.5px}
+.cta-band{margin-top:72px;background:linear-gradient(120deg,var(--gold) 0%,#ffd44d 100%);color:#241a00}
+.cta-band .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:46px 0}
+.cta-band h2{font-family:var(--f-head);font-size:clamp(22px,3vw,34px);margin:0 0 10px;line-height:1.15}
+.cta-band p{margin:0;font-weight:600;max-width:560px}
+.cta-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cta-btns .btn{grid-column:1/-1;justify-content:center;background:var(--navy);color:#fff;font-size:17px}
+.cta-btns .btn:hover{background:var(--navy2)}
+.b2{text-align:center;text-decoration:none;color:#fff;font-weight:800;padding:12px;border-radius:12px;font-size:14px;transition:.15s}
+.b2.vb{background:var(--vb)}.b2.tg{background:var(--tg)}.b2.wa{background:var(--wa)}
+.b2:hover{filter:brightness(1.08);transform:translateY(-2px)}
+@media (max-width:980px){.steps-grid{grid-template-columns:1fr}.cta-band .wrap{grid-template-columns:1fr}}
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;padding:52px 0 64px}
+  .collage{max-width:520px}
+  .index{grid-template-columns:repeat(2,1fr)}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .nav{display:none}.top .tel{margin-left:auto}
+  .m-grid{grid-template-columns:1fr}.m-img{min-height:200px}.m-img img{max-height:220px}
+}
+@media (max-width:680px){
+  .people{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,auto);gap:10px 22px}.stats b{font-size:22px}
+  .cat-head{flex-direction:column;gap:8px}
+  .strip .wrap{grid-template-columns:1fr}
+  /* table → cards */
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{padding:14px 16px;border-top:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;gap:4px 12px;align-items:center}
+  tbody tr:first-child{border-top:0}
+  td{border:0;padding:0}
+  td.idx{display:none}
+  td.th{grid-row:1 / span 3}
+  td.nm{grid-column:2}
+  td[data-l]{grid-column:2;font-size:13.5px;color:var(--muted)}
+  td[data-l]::before{content:attr(data-l) ": ";font-weight:600}
+  td.pr{grid-column:2;font-size:17px}
+  td.pr::before{content:none}
+  td.more{grid-column:1 / -1;text-align:left;width:auto;margin-top:6px}
+  .float{top:auto;bottom:14px;right:10px;transform:none;flex-direction:row-reverse;gap:8px}
+  .float .lbl{display:none}.float a{width:46px;height:46px}.float a span{display:none}
+  .m-body{padding:24px 20px}
+  footer .wrap{padding-bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Український Легіон — на початок">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 57 12.500v19C57 47 46.500 57.500 32 61 17.500 57.500 7 47 7 31.500v-19z" fill="#f2b705"/><path d="M32 8 52 15.500v16C52 44 44 52.500 32 56 20 52.500 12 44 12 31.500v-16z" fill="#0a2540"/><path d="M19 35l13-13 13 13-4.500 4.500L32 31l-8.500 8.500z" fill="#f2b705"/><path d="M24 44l8-8 8 8" fill="none" stroke="#f2b705" stroke-width="4"/></svg>
+      <b>Український Легіон<small>Виробник кріплень</small></b>
+    </a>
+    <nav class="nav" aria-label="Основна навігація">
+      <a href="#catalog">Каталог</a><a href="#about">Про компанію</a><a href="#contacts">Контакти</a>
+    </nav>
+    <a class="tel" href="tel:+380681365607">☎ 068 136 56 07</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge"><i>25</i> років у сфері</span>
+      <h1>Український <span>Легіон</span></h1>
+      <p class="lead">Надійні кріплення для сантехнічних систем водопостачання, каналізації, радіаторів опалення та колекторних шаф — від виробника.</p>
+      <div class="cta">
+        <a class="btn gold" href="#catalog">Переглянути каталог →</a>
+        <a class="btn ghost" href="#contacts">Зв’язатися з менеджером</a>
+      </div>
+      <div class="stats">
+        <div><b>25</b><span>років досвіду</span></div>
+        <div><b>44</b><span>позиції в каталозі</span></div>
+        <div><b>100%</b><span>від виробника</span></div>
+      </div>
+    </div>
+    <div class="collage"><a href="#metalplast"><img src="images/clip1.jpg" alt="Кліпса одинарна"><span>Кліпса одинарна</span></a><a href="#metalplast"><img src="images/clip2.jpg" alt="Кліпса подвійна"><span>Кліпса подвійна</span></a><a href="#floor"><img src="images/floor_staple.jpg" alt="Тепла підлога"><span>Тепла підлога</span></a><a href="#floor"><img src="images/dbl.jpg" alt="Забивне подвійне"><span>Забивне подвійне</span></a><a href="#floor"><img src="images/floor_strip.jpg" alt="Планка"><span>Планка</span></a><a href="#sewer"><img src="images/sewer.jpg" alt="Каналізація"><span>Каналізація</span></a><a href="#boiler"><img src="images/boiler.jpg" alt="Бойлер"><span>Бойлер</span></a><a href="#radiator"><img src="images/rad_new.jpg" alt="Радіатор"><span>Радіатор</span></a><a href="#radiator"><img src="images/rad_white.jpg" alt="Радіатор"><span>Радіатор</span></a><a href="#radiator"><img src="images/rad_corner.jpg" alt="Кутове"><span>Кутове</span></a><a href="#cab-out"><img src="images/cab_out.jpg" alt="Шафа зовнішня"><span>Шафа зовнішня</span></a><a href="#cab-in"><img src="images/cab_in.jpg" alt="Шафа внутрішня"><span>Шафа внутрішня</span></a><div class="collage-cap">Уся наша продукція — натисніть, щоб перейти до розділу</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="strip" id="about">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span><b>Надійність</b>Кріплення для відповідальних систем</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l6 3V9l6 3V4h6v17z"/></svg><span><b>Від виробника</b>Власне виробництво, без посередників</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>25 років у сфері</b>Перевірений досвід та якість</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.800 7L3 21l2-6A8 8 0 1 1 21 12z"/></svg><span><b>Консультація</b>Допоможемо підібрати кріплення</span></div>
+  </div>
+</section>
+
+<section class="block" id="catalog">
+  <div class="wrap">
+    <div class="eyebrow">Каталог продукції</div>
+    <h2 class="sec">Оберіть потрібну позицію</h2>
+    <p class="sub">Ціни вказано без ПДВ. Оберіть розділ, а під таблицею відкрийте потрібну позицію — там фото, розмір, ціна, фасування та розмірна сітка.</p>
+    <div class="index" id="index"><a href="#metalplast"><div class="th"><img src="images/clip1.jpg" alt="" loading="lazy"></div><div><em>01</em><br><b>Кріплення труб металопласт</b></div><div class="meta"><span>6 поз.</span><strong>від 1 грн</strong></div></a><a href="#ekoplast"><div class="th"><img src="images/clip1.jpg" alt="" loading="lazy"></div><div><em>02</em><br><b>Кріплення труб екопласт</b></div><div class="meta"><span>5 поз.</span><strong>від 1,40 грн</strong></div></a><a href="#floor"><div class="th"><img src="images/floor_staple.jpg" alt="" loading="lazy"></div><div><em>03</em><br><b>Кріплення теплої підлоги</b></div><div class="meta"><span>5 поз.</span><strong>від 0,29 грн</strong></div></a><a href="#sewer"><div class="th"><img src="images/sewer.jpg" alt="" loading="lazy"></div><div><em>04</em><br><b>Кріплення каналізації</b></div><div class="meta"><span>2 поз.</span><strong>від 11 грн</strong></div></a><a href="#boiler"><div class="th"><img src="images/boiler.jpg" alt="" loading="lazy"></div><div><em>05</em><br><b>Кріплення бойлера</b></div><div class="meta"><span>3 поз.</span><strong>від 23 грн</strong></div></a><a href="#radiator"><div class="th"><img src="images/rad_new.jpg" alt="" loading="lazy"></div><div><em>06</em><br><b>Кріплення радіаторів</b></div><div class="meta"><span>9 поз.</span><strong>від 11,50 грн</strong></div></a><a href="#cab-out"><div class="th"><img src="images/cab_out.jpg" alt="" loading="lazy"></div><div><em>07</em><br><b>Шафи колекторні для зовнішнього монтажу</b></div><div class="meta"><span>7 поз.</span><strong>від 1 100 грн</strong></div></a><a href="#cab-in"><div class="th"><img src="images/cab_in.jpg" alt="" loading="lazy"></div><div><em>08</em><br><b>Шафи колекторні для внутрішнього монтажу</b></div><div class="meta"><span>7 поз.</span><strong>від 915 грн</strong></div></a></div>
+  </div>
+</section>
+
+<div id="cats"><section class="cat" id="metalplast"><div class="wrap"><div class="cat-head"><div class="num">01</div><div><h2>Кріплення труб металопласт</h2><p>Кліпси для труб із металопласту діаметром 15/16, 18/20 та 22 мм — одинарні та подвійні.</p></div></div><div class="gallery "><figure class="shot"><div class="ph"><img src="images/clip1.jpg" alt="Одинарне кріплення" loading="lazy"></div><figcaption>Одинарне кріплення</figcaption></figure><figure class="shot"><div class="ph"><img src="images/clip2.jpg" alt="Подвійне кріплення" loading="lazy"></div><figcaption>Подвійне кріплення</figcaption></figure></div><div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Можлива комплектація шурупом та дюбелем.</span></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва товару</th><th class="r">К-ть в коробці</th><th class="r">К-ть в упаковці</th><th class="r">Ціна без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="metalplast" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/clip1.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф15/16мм одинарне металопласт</td><td class="r" data-l="В коробці">1000 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">1,10 <small>грн</small></td><td class="more"><a href="#p-metalplast-0">Детальніше ›</a></td></tr><tr data-c="metalplast" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/clip2.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф15/16мм подвійне металопласт</td><td class="r" data-l="В коробці">500 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">1,80 <small>грн</small></td><td class="more"><a href="#p-metalplast-1">Детальніше ›</a></td></tr><tr data-c="metalplast" data-i="2"><td class="idx">3</td><td class="th"><div class="thumb"><img src="images/clip1.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф18/20мм одинарне металопласт</td><td class="r" data-l="В коробці">1000 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">1,40 <small>грн</small></td><td class="more"><a href="#p-metalplast-2">Детальніше ›</a></td></tr><tr data-c="metalplast" data-i="3"><td class="idx">4</td><td class="th"><div class="thumb"><img src="images/clip2.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф18/20мм подвійне металопласт</td><td class="r" data-l="В коробці">500 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">1,90 <small>грн</small></td><td class="more"><a href="#p-metalplast-3">Детальніше ›</a></td></tr><tr data-c="metalplast" data-i="4"><td class="idx">5</td><td class="th"><div class="thumb"><img src="images/clip1.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф22мм одинарне металопласт</td><td class="r" data-l="В коробці">1000 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">1,00 <small>грн</small></td><td class="more"><a href="#p-metalplast-4">Детальніше ›</a></td></tr><tr data-c="metalplast" data-i="5"><td class="idx">6</td><td class="th"><div class="thumb"><img src="images/clip2.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф22мм подвійне металопласт</td><td class="r" data-l="В коробці">500 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">2,40 <small>грн</small></td><td class="more"><a href="#p-metalplast-5">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-metalplast-0"><summary><span class="t">Ф15/16мм одинарне металопласт</span><span class="pp">1,10 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip1.jpg" alt="Ф15/16мм одинарне металопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації однієї труби із металопласту діаметром 15/16 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,10 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø15/16 мм</dd><dt>Тип</dt><dd>Одинарне</dd><dt>Матеріал труби</dt><dd>Металопласт</dd><dt>В коробці</dt><dd>1000 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-metalplast-0" class=cur>Ф15/16 · одинарне</a><a href="#p-metalplast-1">Ф15/16 · подвійне</a><a href="#p-metalplast-2">Ф18/20 · одинарне</a><a href="#p-metalplast-3">Ф18/20 · подвійне</a><a href="#p-metalplast-4">Ф22 · одинарне</a><a href="#p-metalplast-5">Ф22 · подвійне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф15/16мм%20одинарне%20металопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-metalplast-1"><summary><span class="t">Ф15/16мм подвійне металопласт</span><span class="pp">1,80 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip2.jpg" alt="Ф15/16мм подвійне металопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації двох труб із металопласту діаметром 15/16 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,80 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø15/16 мм</dd><dt>Тип</dt><dd>Подвійне</dd><dt>Матеріал труби</dt><dd>Металопласт</dd><dt>В коробці</dt><dd>500 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-metalplast-0">Ф15/16 · одинарне</a><a href="#p-metalplast-1" class=cur>Ф15/16 · подвійне</a><a href="#p-metalplast-2">Ф18/20 · одинарне</a><a href="#p-metalplast-3">Ф18/20 · подвійне</a><a href="#p-metalplast-4">Ф22 · одинарне</a><a href="#p-metalplast-5">Ф22 · подвійне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф15/16мм%20подвійне%20металопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-metalplast-2"><summary><span class="t">Ф18/20мм одинарне металопласт</span><span class="pp">1,40 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip1.jpg" alt="Ф18/20мм одинарне металопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації однієї труби із металопласту діаметром 18/20 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,40 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø18/20 мм</dd><dt>Тип</dt><dd>Одинарне</dd><dt>Матеріал труби</dt><dd>Металопласт</dd><dt>В коробці</dt><dd>1000 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-metalplast-0">Ф15/16 · одинарне</a><a href="#p-metalplast-1">Ф15/16 · подвійне</a><a href="#p-metalplast-2" class=cur>Ф18/20 · одинарне</a><a href="#p-metalplast-3">Ф18/20 · подвійне</a><a href="#p-metalplast-4">Ф22 · одинарне</a><a href="#p-metalplast-5">Ф22 · подвійне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф18/20мм%20одинарне%20металопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-metalplast-3"><summary><span class="t">Ф18/20мм подвійне металопласт</span><span class="pp">1,90 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip2.jpg" alt="Ф18/20мм подвійне металопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації двох труб із металопласту діаметром 18/20 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,90 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø18/20 мм</dd><dt>Тип</dt><dd>Подвійне</dd><dt>Матеріал труби</dt><dd>Металопласт</dd><dt>В коробці</dt><dd>500 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-metalplast-0">Ф15/16 · одинарне</a><a href="#p-metalplast-1">Ф15/16 · подвійне</a><a href="#p-metalplast-2">Ф18/20 · одинарне</a><a href="#p-metalplast-3" class=cur>Ф18/20 · подвійне</a><a href="#p-metalplast-4">Ф22 · одинарне</a><a href="#p-metalplast-5">Ф22 · подвійне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф18/20мм%20подвійне%20металопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-metalplast-4"><summary><span class="t">Ф22мм одинарне металопласт</span><span class="pp">1,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip1.jpg" alt="Ф22мм одинарне металопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації однієї труби із металопласту діаметром 22 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø22 мм</dd><dt>Тип</dt><dd>Одинарне</dd><dt>Матеріал труби</dt><dd>Металопласт</dd><dt>В коробці</dt><dd>1000 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-metalplast-0">Ф15/16 · одинарне</a><a href="#p-metalplast-1">Ф15/16 · подвійне</a><a href="#p-metalplast-2">Ф18/20 · одинарне</a><a href="#p-metalplast-3">Ф18/20 · подвійне</a><a href="#p-metalplast-4" class=cur>Ф22 · одинарне</a><a href="#p-metalplast-5">Ф22 · подвійне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф22мм%20одинарне%20металопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-metalplast-5"><summary><span class="t">Ф22мм подвійне металопласт</span><span class="pp">2,40 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip2.jpg" alt="Ф22мм подвійне металопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації двох труб із металопласту діаметром 22 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">2,40 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø22 мм</dd><dt>Тип</dt><dd>Подвійне</dd><dt>Матеріал труби</dt><dd>Металопласт</dd><dt>В коробці</dt><dd>500 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-metalplast-0">Ф15/16 · одинарне</a><a href="#p-metalplast-1">Ф15/16 · подвійне</a><a href="#p-metalplast-2">Ф18/20 · одинарне</a><a href="#p-metalplast-3">Ф18/20 · подвійне</a><a href="#p-metalplast-4">Ф22 · одинарне</a><a href="#p-metalplast-5" class=cur>Ф22 · подвійне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф22мм%20подвійне%20металопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section><section class="cat" id="ekoplast"><div class="wrap"><div class="cat-head"><div class="num">02</div><div><h2>Кріплення труб екопласт</h2><p>Кліпси для труб із екопласту діаметром 20/22, 25/27 та 32/34 мм — одинарні та подвійні.</p></div></div><div class="gallery "><figure class="shot"><div class="ph"><img src="images/clip1.jpg" alt="Одинарне кріплення" loading="lazy"></div><figcaption>Одинарне кріплення</figcaption></figure><figure class="shot"><div class="ph"><img src="images/clip3.jpg" alt="Подвійне кріплення з шурупом і дюбелем" loading="lazy"></div><figcaption>Подвійне кріплення з шурупом і дюбелем</figcaption></figure></div><div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Можлива комплектація шурупом та дюбелем.</span></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва товару</th><th class="r">К-ть в коробці</th><th class="r">К-ть в упаковці</th><th class="r">Ціна без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="ekoplast" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/clip1.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф20/22мм одинарне екопласт</td><td class="r" data-l="В коробці">1200 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">1,40 <small>грн</small></td><td class="more"><a href="#p-ekoplast-0">Детальніше ›</a></td></tr><tr data-c="ekoplast" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/clip3.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф20/22мм подвійне екопласт</td><td class="r" data-l="В коробці">800 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">2,55 <small>грн</small></td><td class="more"><a href="#p-ekoplast-1">Детальніше ›</a></td></tr><tr data-c="ekoplast" data-i="2"><td class="idx">3</td><td class="th"><div class="thumb"><img src="images/clip1.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф25/27мм одинарне екопласт</td><td class="r" data-l="В коробці">1200 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">1,70 <small>грн</small></td><td class="more"><a href="#p-ekoplast-2">Детальніше ›</a></td></tr><tr data-c="ekoplast" data-i="3"><td class="idx">4</td><td class="th"><div class="thumb"><img src="images/clip3.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф25/27мм подвійне екопласт</td><td class="r" data-l="В коробці">700 шт.</td><td class="r" data-l="В упаковці">50 шт.</td><td class="r pr">2,90 <small>грн</small></td><td class="more"><a href="#p-ekoplast-3">Детальніше ›</a></td></tr><tr data-c="ekoplast" data-i="4"><td class="idx">5</td><td class="th"><div class="thumb"><img src="images/clip1.jpg" alt="" loading="lazy"></div></td><td class="nm">Ф32/34мм одинарне екопласт</td><td class="r" data-l="В коробці">600 шт.</td><td class="r" data-l="В упаковці">500 шт.</td><td class="r pr">1,95 <small>грн</small></td><td class="more"><a href="#p-ekoplast-4">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-ekoplast-0"><summary><span class="t">Ф20/22мм одинарне екопласт</span><span class="pp">1,40 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip1.jpg" alt="Ф20/22мм одинарне екопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації однієї труби із екопласту діаметром 20/22 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,40 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø20/22 мм</dd><dt>Тип</dt><dd>Одинарне</dd><dt>Матеріал труби</dt><dd>Екопласт</dd><dt>В коробці</dt><dd>1200 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-ekoplast-0" class=cur>Ф20/22 · одинарне</a><a href="#p-ekoplast-1">Ф20/22 · подвійне</a><a href="#p-ekoplast-2">Ф25/27 · одинарне</a><a href="#p-ekoplast-3">Ф25/27 · подвійне</a><a href="#p-ekoplast-4">Ф32/34 · одинарне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф20/22мм%20одинарне%20екопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-ekoplast-1"><summary><span class="t">Ф20/22мм подвійне екопласт</span><span class="pp">2,55 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip3.jpg" alt="Ф20/22мм подвійне екопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації двох труб із екопласту діаметром 20/22 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">2,55 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø20/22 мм</dd><dt>Тип</dt><dd>Подвійне</dd><dt>Матеріал труби</dt><dd>Екопласт</dd><dt>В коробці</dt><dd>800 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-ekoplast-0">Ф20/22 · одинарне</a><a href="#p-ekoplast-1" class=cur>Ф20/22 · подвійне</a><a href="#p-ekoplast-2">Ф25/27 · одинарне</a><a href="#p-ekoplast-3">Ф25/27 · подвійне</a><a href="#p-ekoplast-4">Ф32/34 · одинарне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф20/22мм%20подвійне%20екопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-ekoplast-2"><summary><span class="t">Ф25/27мм одинарне екопласт</span><span class="pp">1,70 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip1.jpg" alt="Ф25/27мм одинарне екопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації однієї труби із екопласту діаметром 25/27 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,70 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø25/27 мм</dd><dt>Тип</dt><dd>Одинарне</dd><dt>Матеріал труби</dt><dd>Екопласт</dd><dt>В коробці</dt><dd>1200 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-ekoplast-0">Ф20/22 · одинарне</a><a href="#p-ekoplast-1">Ф20/22 · подвійне</a><a href="#p-ekoplast-2" class=cur>Ф25/27 · одинарне</a><a href="#p-ekoplast-3">Ф25/27 · подвійне</a><a href="#p-ekoplast-4">Ф32/34 · одинарне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф25/27мм%20одинарне%20екопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-ekoplast-3"><summary><span class="t">Ф25/27мм подвійне екопласт</span><span class="pp">2,90 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip3.jpg" alt="Ф25/27мм подвійне екопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації двох труб із екопласту діаметром 25/27 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">2,90 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø25/27 мм</dd><dt>Тип</dt><dd>Подвійне</dd><dt>Матеріал труби</dt><dd>Екопласт</dd><dt>В коробці</dt><dd>700 шт.</dd><dt>В упаковці</dt><dd>50 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-ekoplast-0">Ф20/22 · одинарне</a><a href="#p-ekoplast-1">Ф20/22 · подвійне</a><a href="#p-ekoplast-2">Ф25/27 · одинарне</a><a href="#p-ekoplast-3" class=cur>Ф25/27 · подвійне</a><a href="#p-ekoplast-4">Ф32/34 · одинарне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф25/27мм%20подвійне%20екопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-ekoplast-4"><summary><span class="t">Ф32/34мм одинарне екопласт</span><span class="pp">1,95 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/clip1.jpg" alt="Ф32/34мм одинарне екопласт" loading="lazy"></div><div>
+<p>Кріплення для фіксації однієї труби із екопласту діаметром 32/34 мм. Можлива комплектація шурупом та дюбелем.</p><div class="price">1,95 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø32/34 мм</dd><dt>Тип</dt><dd>Одинарне</dd><dt>Матеріал труби</dt><dd>Екопласт</dd><dt>В коробці</dt><dd>600 шт.</dd><dt>В упаковці</dt><dd>500 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-ekoplast-0">Ф20/22 · одинарне</a><a href="#p-ekoplast-1">Ф20/22 · подвійне</a><a href="#p-ekoplast-2">Ф25/27 · одинарне</a><a href="#p-ekoplast-3">Ф25/27 · подвійне</a><a href="#p-ekoplast-4" class=cur>Ф32/34 · одинарне</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20Ф32/34мм%20одинарне%20екопласт" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section><section class="cat" id="floor"><div class="wrap"><div class="cat-head"><div class="num">03</div><div><h2>Кріплення теплої підлоги</h2><p>Скоби, забивні кріплення та монтажні планки для укладання труб теплої підлоги.</p></div></div><div class="gallery "><figure class="shot"><div class="ph"><img src="images/floor_staple.jpg" alt="Кріплення довж. 40 та 55 мм" loading="lazy"></div><figcaption>Кріплення довж. 40 та 55 мм</figcaption></figure><figure class="shot"><div class="ph"><img src="images/floor_nail.jpg" alt="Кріплення забивне одинарне, 100 мм" loading="lazy"></div><figcaption>Кріплення забивне одинарне, 100 мм</figcaption></figure><figure class="shot"><div class="ph"><img src="images/dbl.jpg" alt="Кріплення забивне подвійне, 100 мм" loading="lazy"></div><figcaption>Кріплення забивне подвійне, 100 мм</figcaption></figure><figure class="shot"><div class="ph"><img src="images/floor_strip.jpg" alt="Планка теплої підлоги, 0,5 м" loading="lazy"></div><figcaption>Планка теплої підлоги, 0,5 м</figcaption></figure></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва товару</th><th class="r">К-ть в коробці</th><th class="r">К-ть в упаковці</th><th class="r">Ціна без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="floor" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/floor_staple.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня теплої підлоги довж. 40мм</td><td class="r" data-l="В коробці">3000 шт.</td><td class="r" data-l="В упаковці">100 шт.</td><td class="r pr">0,29 <small>грн</small></td><td class="more"><a href="#p-floor-0">Детальніше ›</a></td></tr><tr data-c="floor" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/floor_staple.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня теплої підлоги довж. 55мм</td><td class="r" data-l="В коробці">3000 шт.</td><td class="r" data-l="В упаковці">100 шт.</td><td class="r pr">0,31 <small>грн</small></td><td class="more"><a href="#p-floor-1">Детальніше ›</a></td></tr><tr data-c="floor" data-i="2"><td class="idx">3</td><td class="th"><div class="thumb"><img src="images/floor_nail.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня забивне одинарне довж. 100мм</td><td class="r" data-l="В коробці">1000 шт.</td><td class="r" data-l="В упаковці">100 шт.</td><td class="r pr">1,45 <small>грн</small></td><td class="more"><a href="#p-floor-2">Детальніше ›</a></td></tr><tr data-c="floor" data-i="3"><td class="idx">4</td><td class="th"><div class="thumb"><img src="images/dbl.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня забивне подвійне довж. 100мм</td><td class="r" data-l="В коробці">1000 шт.</td><td class="r" data-l="В упаковці">100 шт.</td><td class="r pr">1,75 <small>грн</small></td><td class="more"><a href="#p-floor-3">Детальніше ›</a></td></tr><tr data-c="floor" data-i="4"><td class="idx">5</td><td class="th"><div class="thumb"><img src="images/floor_strip.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня планка теплої підлоги довж. 0,5м</td><td class="r" data-l="В коробці">300 шт.</td><td class="r" data-l="В упаковці">1 шт.</td><td class="r pr">7,40 <small>грн</small></td><td class="more"><a href="#p-floor-4">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-floor-0"><summary><span class="t">К-ня теплої підлоги довж. 40мм</span><span class="pp">0,29 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/floor_staple.jpg" alt="К-ня теплої підлоги довж. 40мм" loading="lazy"></div><div>
+<p>Кріплення для фіксації труби теплої підлоги, довжина 40 мм.</p><div class="price">0,29 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Довжина</dt><dd>40 мм</dd><dt>В коробці</dt><dd>3000 шт.</dd><dt>В упаковці</dt><dd>100 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-floor-0" class=cur>40 мм</a><a href="#p-floor-1">55 мм</a><a href="#p-floor-2">Забивне · одинарне</a><a href="#p-floor-3">Забивне · подвійне</a><a href="#p-floor-4">Планка 0,5 м</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20теплої%20підлоги%20довж.%2040мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-floor-1"><summary><span class="t">К-ня теплої підлоги довж. 55мм</span><span class="pp">0,31 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/floor_staple.jpg" alt="К-ня теплої підлоги довж. 55мм" loading="lazy"></div><div>
+<p>Кріплення для фіксації труби теплої підлоги, довжина 55 мм.</p><div class="price">0,31 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Довжина</dt><dd>55 мм</dd><dt>В коробці</dt><dd>3000 шт.</dd><dt>В упаковці</dt><dd>100 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-floor-0">40 мм</a><a href="#p-floor-1" class=cur>55 мм</a><a href="#p-floor-2">Забивне · одинарне</a><a href="#p-floor-3">Забивне · подвійне</a><a href="#p-floor-4">Планка 0,5 м</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20теплої%20підлоги%20довж.%2055мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-floor-2"><summary><span class="t">К-ня забивне одинарне довж. 100мм</span><span class="pp">1,45 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/floor_nail.jpg" alt="К-ня забивне одинарне довж. 100мм" loading="lazy"></div><div>
+<p>Забивне кріплення під одну трубу, довжина 100 мм.</p><div class="price">1,45 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Довжина</dt><dd>100 мм</dd><dt>Тип</dt><dd>Одинарне</dd><dt>В коробці</dt><dd>1000 шт.</dd><dt>В упаковці</dt><dd>100 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-floor-0">40 мм</a><a href="#p-floor-1">55 мм</a><a href="#p-floor-2" class=cur>Забивне · одинарне</a><a href="#p-floor-3">Забивне · подвійне</a><a href="#p-floor-4">Планка 0,5 м</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20забивне%20одинарне%20довж.%20100мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-floor-3"><summary><span class="t">К-ня забивне подвійне довж. 100мм</span><span class="pp">1,75 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/dbl.jpg" alt="К-ня забивне подвійне довж. 100мм" loading="lazy"></div><div>
+<p>Забивне кріплення під дві труби, довжина 100 мм.</p><div class="price">1,75 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Довжина</dt><dd>100 мм</dd><dt>Тип</dt><dd>Подвійне</dd><dt>В коробці</dt><dd>1000 шт.</dd><dt>В упаковці</dt><dd>100 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-floor-0">40 мм</a><a href="#p-floor-1">55 мм</a><a href="#p-floor-2">Забивне · одинарне</a><a href="#p-floor-3" class=cur>Забивне · подвійне</a><a href="#p-floor-4">Планка 0,5 м</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20забивне%20подвійне%20довж.%20100мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-floor-4"><summary><span class="t">К-ня планка теплої підлоги довж. 0,5м</span><span class="pp">7,40 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/floor_strip.jpg" alt="К-ня планка теплої підлоги довж. 0,5м" loading="lazy"></div><div>
+<p>Монтажна планка для укладання труб теплої підлоги, довжина 0,5 м.</p><div class="price">7,40 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Довжина</dt><dd>0,5 м</dd><dt>В коробці</dt><dd>300 шт.</dd><dt>В упаковці</dt><dd>1 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-floor-0">40 мм</a><a href="#p-floor-1">55 мм</a><a href="#p-floor-2">Забивне · одинарне</a><a href="#p-floor-3">Забивне · подвійне</a><a href="#p-floor-4" class=cur>Планка 0,5 м</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20планка%20теплої%20підлоги%20довж.%200,5м" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section><section class="cat" id="sewer"><div class="wrap"><div class="cat-head"><div class="num">04</div><div><h2>Кріплення каналізації</h2><p>Надійні кріплення для каналізаційних труб діаметром 50 та 110 мм.</p></div></div><div class="gallery one"><figure class="shot"><div class="ph"><img src="images/sewer.jpg" alt="Кріплення каналізаційне Ф50 та Ф110" loading="lazy"></div><figcaption>Кріплення каналізаційне Ф50 та Ф110</figcaption></figure></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва товару</th><th class="r">К-ть в коробці</th><th class="r">К-ть в упаковці</th><th class="r">Ціна без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="sewer" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/sewer.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня каналізаційне Ф50</td><td class="r" data-l="В коробці">100 шт.</td><td class="r" data-l="В упаковці">1 шт.</td><td class="r pr">11,00 <small>грн</small></td><td class="more"><a href="#p-sewer-0">Детальніше ›</a></td></tr><tr data-c="sewer" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/sewer.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня каналізаційне Ф110</td><td class="r" data-l="В коробці">100 шт.</td><td class="r" data-l="В упаковці">1 шт.</td><td class="r pr">13,00 <small>грн</small></td><td class="more"><a href="#p-sewer-1">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-sewer-0"><summary><span class="t">К-ня каналізаційне Ф50</span><span class="pp">11,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/sewer.jpg" alt="К-ня каналізаційне Ф50" loading="lazy"></div><div>
+<p>Кріплення для каналізаційної труби діаметром 50 мм.</p><div class="price">11,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø50 мм</dd><dt>В коробці</dt><dd>100 шт.</dd><dt>В упаковці</dt><dd>1 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-sewer-0" class=cur>Ф50</a><a href="#p-sewer-1">Ф110</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20каналізаційне%20Ф50" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-sewer-1"><summary><span class="t">К-ня каналізаційне Ф110</span><span class="pp">13,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/sewer.jpg" alt="К-ня каналізаційне Ф110" loading="lazy"></div><div>
+<p>Кріплення для каналізаційної труби діаметром 110 мм.</p><div class="price">13,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Діаметр труби</dt><dd>Ø110 мм</dd><dt>В коробці</dt><dd>100 шт.</dd><dt>В упаковці</dt><dd>1 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-sewer-0">Ф50</a><a href="#p-sewer-1" class=cur>Ф110</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20каналізаційне%20Ф110" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section><section class="cat" id="boiler"><div class="wrap"><div class="cat-head"><div class="num">05</div><div><h2>Кріплення бойлера</h2><p>Кріплення для бойлера одразу з дюбелем — три типорозміри.</p></div></div><div class="gallery one"><figure class="shot"><div class="ph"><img src="images/boiler.jpg" alt="Кріплення бойлера з дюбелем" loading="lazy"></div><figcaption>Кріплення бойлера з дюбелем</figcaption></figure></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва товару</th><th class="r">К-ть в коробці</th><th class="r">К-ть в упаковці</th><th class="r">Ціна без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="boiler" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/boiler.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня бойлера 10/100 з дюбелем</td><td class="r" data-l="В коробці">200 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">23,00 <small>грн</small></td><td class="more"><a href="#p-boiler-0">Детальніше ›</a></td></tr><tr data-c="boiler" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/boiler.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня бойлера 10/120 з дюбелем</td><td class="r" data-l="В коробці">200 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">25,00 <small>грн</small></td><td class="more"><a href="#p-boiler-1">Детальніше ›</a></td></tr><tr data-c="boiler" data-i="2"><td class="idx">3</td><td class="th"><div class="thumb"><img src="images/boiler.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня бойлера 10/140 з дюбелем</td><td class="r" data-l="В коробці">200 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">28,60 <small>грн</small></td><td class="more"><a href="#p-boiler-2">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-boiler-0"><summary><span class="t">К-ня бойлера 10/100 з дюбелем</span><span class="pp">23,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/boiler.jpg" alt="К-ня бойлера 10/100 з дюбелем" loading="lazy"></div><div>
+<p>Кріплення бойлера розміром 10/100 мм, іде з дюбелем.</p><div class="price">23,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір</dt><dd>10/100 мм</dd><dt>Комплектація</dt><dd>З дюбелем</dd><dt>В коробці</dt><dd>200 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-boiler-0" class=cur>10/100</a><a href="#p-boiler-1">10/120</a><a href="#p-boiler-2">10/140</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20бойлера%2010/100%20з%20дюбелем" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-boiler-1"><summary><span class="t">К-ня бойлера 10/120 з дюбелем</span><span class="pp">25,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/boiler.jpg" alt="К-ня бойлера 10/120 з дюбелем" loading="lazy"></div><div>
+<p>Кріплення бойлера розміром 10/120 мм, іде з дюбелем.</p><div class="price">25,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір</dt><dd>10/120 мм</dd><dt>Комплектація</dt><dd>З дюбелем</dd><dt>В коробці</dt><dd>200 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-boiler-0">10/100</a><a href="#p-boiler-1" class=cur>10/120</a><a href="#p-boiler-2">10/140</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20бойлера%2010/120%20з%20дюбелем" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-boiler-2"><summary><span class="t">К-ня бойлера 10/140 з дюбелем</span><span class="pp">28,60 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/boiler.jpg" alt="К-ня бойлера 10/140 з дюбелем" loading="lazy"></div><div>
+<p>Кріплення бойлера розміром 10/140 мм, іде з дюбелем.</p><div class="price">28,60 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір</dt><dd>10/140 мм</dd><dt>Комплектація</dt><dd>З дюбелем</dd><dt>В коробці</dt><dd>200 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-boiler-0">10/100</a><a href="#p-boiler-1">10/120</a><a href="#p-boiler-2" class=cur>10/140</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20бойлера%2010/140%20з%20дюбелем" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section><section class="cat" id="radiator"><div class="wrap"><div class="cat-head"><div class="num">06</div><div><h2>Кріплення радіаторів</h2><p>Ковані кріплення для радіаторів опалення різних діаметрів і довжин, а також кутове кріплення для гіпсокартону.</p></div></div><div class="gallery "><figure class="shot"><div class="ph"><img src="images/rad_new.jpg" alt="Коване кріплення з дюбелем" loading="lazy"></div><figcaption>Коване кріплення з дюбелем</figcaption></figure><figure class="shot"><div class="ph"><img src="images/rad_white.jpg" alt="Кріплення коване з дюбелем" loading="lazy"></div><figcaption>Кріплення коване з дюбелем</figcaption></figure><figure class="shot"><div class="ph"><img src="images/rad_corner.jpg" alt="Кріплення кутове" loading="lazy"></div><figcaption>Кріплення кутове</figcaption></figure></div><div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><span>Кріплення йде одразу з дюбелем: в упаковці 2 штуки + 2 дюбеля.</span></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва товару</th><th class="r">К-ть в коробці</th><th class="r">К-ть в упаковці</th><th class="r">Ціна за упаковку без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="radiator" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф7 довжина 170мм</td><td class="r" data-l="В коробці">250 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">11,50 <small>грн</small></td><td class="more"><a href="#p-radiator-0">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф8 довжина 170мм</td><td class="r" data-l="В коробці">100 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">12,50 <small>грн</small></td><td class="more"><a href="#p-radiator-1">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="2"><td class="idx">3</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф8 довжина 230мм</td><td class="r" data-l="В коробці">100 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">15,00 <small>грн</small></td><td class="more"><a href="#p-radiator-2">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="3"><td class="idx">4</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф8 довжина 250мм</td><td class="r" data-l="В коробці">100 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">16,00 <small>грн</small></td><td class="more"><a href="#p-radiator-3">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="4"><td class="idx">5</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф10 довжина 230мм</td><td class="r" data-l="В коробці">100 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">17,00 <small>грн</small></td><td class="more"><a href="#p-radiator-4">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="5"><td class="idx">6</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф10 довжина 250мм</td><td class="r" data-l="В коробці">100 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">19,00 <small>грн</small></td><td class="more"><a href="#p-radiator-5">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="6"><td class="idx">7</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф10 довжина 250мм (СРСР)</td><td class="r" data-l="В коробці">150 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">19,00 <small>грн</small></td><td class="more"><a href="#p-radiator-6">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="7"><td class="idx">8</td><td class="th"><div class="thumb"><img src="images/rad_new.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня коване Ф10 довжина 300мм (СРСР)</td><td class="r" data-l="В коробці">120 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">21,00 <small>грн</small></td><td class="more"><a href="#p-radiator-7">Детальніше ›</a></td></tr><tr data-c="radiator" data-i="8"><td class="idx">9</td><td class="th"><div class="thumb"><img src="images/rad_corner.jpg" alt="" loading="lazy"></div></td><td class="nm">К-ня кутове для гіпсокартону</td><td class="r" data-l="В коробці">200 шт.</td><td class="r" data-l="В упаковці">2 шт.</td><td class="r pr">25,00 <small>грн</small></td><td class="more"><a href="#p-radiator-8">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-radiator-0"><summary><span class="t">К-ня коване Ф7 довжина 170мм</span><span class="pp">11,50 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф7 довжина 170мм" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø7 мм, довжина 170 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">11,50 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø7 мм</dd><dt>Довжина</dt><dd>170 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>250 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0" class=cur>Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф7%20довжина%20170мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-1"><summary><span class="t">К-ня коване Ф8 довжина 170мм</span><span class="pp">12,50 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф8 довжина 170мм" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø8 мм, довжина 170 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">12,50 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø8 мм</dd><dt>Довжина</dt><dd>170 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>100 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1" class=cur>Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф8%20довжина%20170мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-2"><summary><span class="t">К-ня коване Ф8 довжина 230мм</span><span class="pp">15,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф8 довжина 230мм" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø8 мм, довжина 230 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">15,00 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø8 мм</dd><dt>Довжина</dt><dd>230 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>100 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2" class=cur>Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф8%20довжина%20230мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-3"><summary><span class="t">К-ня коване Ф8 довжина 250мм</span><span class="pp">16,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф8 довжина 250мм" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø8 мм, довжина 250 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">16,00 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø8 мм</dd><dt>Довжина</dt><dd>250 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>100 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3" class=cur>Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф8%20довжина%20250мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-4"><summary><span class="t">К-ня коване Ф10 довжина 230мм</span><span class="pp">17,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф10 довжина 230мм" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø10 мм, довжина 230 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">17,00 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø10 мм</dd><dt>Довжина</dt><dd>230 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>100 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4" class=cur>Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф10%20довжина%20230мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-5"><summary><span class="t">К-ня коване Ф10 довжина 250мм</span><span class="pp">19,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф10 довжина 250мм" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø10 мм, довжина 250 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">19,00 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø10 мм</dd><dt>Довжина</dt><dd>250 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>100 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5" class=cur>Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф10%20довжина%20250мм" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-6"><summary><span class="t">К-ня коване Ф10 довжина 250мм (СРСР)</span><span class="pp">19,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф10 довжина 250мм (СРСР)" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø10 мм, довжина 250 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">19,00 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø10 мм</dd><dt>Довжина</dt><dd>250 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>150 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6" class=cur>Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф10%20довжина%20250мм%20(СРСР)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-7"><summary><span class="t">К-ня коване Ф10 довжина 300мм (СРСР)</span><span class="pp">21,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_new.jpg" alt="К-ня коване Ф10 довжина 300мм (СРСР)" loading="lazy"></div><div>
+<p>Коване кріплення для радіатора Ø10 мм, довжина 300 мм. Йде одразу з дюбелем: в упаковці 2 кронштейни та 2 дюбеля.</p><div class="price">21,00 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Діаметр</dt><dd>Ø10 мм</dd><dt>Довжина</dt><dd>300 мм</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>120 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7" class=cur>Ф10 · 300 (СРСР)</a><a href="#p-radiator-8">Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20коване%20Ф10%20довжина%20300мм%20(СРСР)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-radiator-8"><summary><span class="t">К-ня кутове для гіпсокартону</span><span class="pp">25,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/rad_corner.jpg" alt="К-ня кутове для гіпсокартону" loading="lazy"></div><div>
+<p>Кутове кріплення для радіаторів, призначене для монтажу на гіпсокартон.</p><div class="price">25,00 <small>грн без ПДВ / упаковка</small></div>
+<dl class="spec"><dt>Тип</dt><dd>Кутове</dd><dt>Застосування</dt><dd>Гіпсокартон</dd><dt>Комплектація</dt><dd>2 шт. + 2 дюбеля</dd><dt>В коробці</dt><dd>200 шт.</dd><dt>В упаковці</dt><dd>2 шт.</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-radiator-0">Ф7 · 170</a><a href="#p-radiator-1">Ф8 · 170</a><a href="#p-radiator-2">Ф8 · 230</a><a href="#p-radiator-3">Ф8 · 250</a><a href="#p-radiator-4">Ф10 · 230</a><a href="#p-radiator-5">Ф10 · 250</a><a href="#p-radiator-6">Ф10 · 250 (СРСР)</a><a href="#p-radiator-7">Ф10 · 300 (СРСР)</a><a href="#p-radiator-8" class=cur>Кутове</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20К-ня%20кутове%20для%20гіпсокартону" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section><section class="cat" id="cab-out"><div class="wrap"><div class="cat-head"><div class="num">07</div><div><h2>Шафи колекторні для зовнішнього монтажу</h2><p>Зовнішній (накладний) монтаж. Корпус повністю пофарбований.</p></div></div><div class="gallery one"><figure class="shot"><div class="ph"><img src="images/cab_out.jpg" alt="Шафа колекторна зовнішня" loading="lazy"></div><figcaption>Шафа колекторна зовнішня</figcaption></figure></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва</th><th>Розмір (ШхВхГ), мм</th><th class="r">К-сть виходів</th><th class="r">Вага, кг</th><th class="r">Ціна без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="cab-out" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/cab_out.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКЗ-00(SGP-0)</td><td class="r" data-l="Розмір, мм">390 × 580 × 110</td><td class="r" data-l="Виходів">4</td><td class="r" data-l="Вага">5,50 кг</td><td class="r pr">1 100,00 <small>грн</small></td><td class="more"><a href="#p-cab-out-0">Детальніше ›</a></td></tr><tr data-c="cab-out" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/cab_out.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКЗ-01(SGP-1)</td><td class="r" data-l="Розмір, мм">490 × 580 × 110</td><td class="r" data-l="Виходів">6</td><td class="r" data-l="Вага">6,20 кг</td><td class="r pr">1 270,00 <small>грн</small></td><td class="more"><a href="#p-cab-out-1">Детальніше ›</a></td></tr><tr data-c="cab-out" data-i="2"><td class="idx">3</td><td class="th"><div class="thumb"><img src="images/cab_out.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКЗ-02(SGP-2)</td><td class="r" data-l="Розмір, мм">620 × 580 × 110</td><td class="r" data-l="Виходів">8</td><td class="r" data-l="Вага">6,60 кг</td><td class="r pr">1 460,00 <small>грн</small></td><td class="more"><a href="#p-cab-out-2">Детальніше ›</a></td></tr><tr data-c="cab-out" data-i="3"><td class="idx">4</td><td class="th"><div class="thumb"><img src="images/cab_out.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКЗ-03(SGP-3)</td><td class="r" data-l="Розмір, мм">770 × 580 × 110</td><td class="r" data-l="Виходів">10</td><td class="r" data-l="Вага">7,60 кг</td><td class="r pr">1 600,00 <small>грн</small></td><td class="more"><a href="#p-cab-out-3">Детальніше ›</a></td></tr><tr data-c="cab-out" data-i="4"><td class="idx">5</td><td class="th"><div class="thumb"><img src="images/cab_out.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКЗ-04(SGP-4)</td><td class="r" data-l="Розмір, мм">850 × 580 × 110</td><td class="r" data-l="Виходів">12</td><td class="r" data-l="Вага">8,30 кг</td><td class="r pr">1 700,00 <small>грн</small></td><td class="more"><a href="#p-cab-out-4">Детальніше ›</a></td></tr><tr data-c="cab-out" data-i="5"><td class="idx">6</td><td class="th"><div class="thumb"><img src="images/cab_out.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКЗ-05(SGP-5)</td><td class="r" data-l="Розмір, мм">1020 × 580 × 110</td><td class="r" data-l="Виходів">14</td><td class="r" data-l="Вага">10,00 кг</td><td class="r pr">1 870,00 <small>грн</small></td><td class="more"><a href="#p-cab-out-5">Детальніше ›</a></td></tr><tr data-c="cab-out" data-i="6"><td class="idx">7</td><td class="th"><div class="thumb"><img src="images/cab_out.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКЗ-06(SGP-6)</td><td class="r" data-l="Розмір, мм">1195 × 580 × 110</td><td class="r" data-l="Виходів">16</td><td class="r" data-l="Вага">12,00 кг</td><td class="r pr">2 000,00 <small>грн</small></td><td class="more"><a href="#p-cab-out-6">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-cab-out-0"><summary><span class="t">ШКЗ-00(SGP-0)</span><span class="pp">1 100,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_out.jpg" alt="ШКЗ-00(SGP-0)" loading="lazy"></div><div>
+<p>Колекторна шафа для зовнішнього (накладного) монтажу. Корпус повністю пофарбований.</p><div class="price">1 100,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>390 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>4</dd><dt>Вага</dt><dd>5,50 кг</dd><dt>Виконання</dt><dd>Зовнішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-out-0" class=cur>ШКЗ-00</a><a href="#p-cab-out-1">ШКЗ-01</a><a href="#p-cab-out-2">ШКЗ-02</a><a href="#p-cab-out-3">ШКЗ-03</a><a href="#p-cab-out-4">ШКЗ-04</a><a href="#p-cab-out-5">ШКЗ-05</a><a href="#p-cab-out-6">ШКЗ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКЗ-00(SGP-0)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-out-1"><summary><span class="t">ШКЗ-01(SGP-1)</span><span class="pp">1 270,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_out.jpg" alt="ШКЗ-01(SGP-1)" loading="lazy"></div><div>
+<p>Колекторна шафа для зовнішнього (накладного) монтажу. Корпус повністю пофарбований.</p><div class="price">1 270,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>490 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>6</dd><dt>Вага</dt><dd>6,20 кг</dd><dt>Виконання</dt><dd>Зовнішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-out-0">ШКЗ-00</a><a href="#p-cab-out-1" class=cur>ШКЗ-01</a><a href="#p-cab-out-2">ШКЗ-02</a><a href="#p-cab-out-3">ШКЗ-03</a><a href="#p-cab-out-4">ШКЗ-04</a><a href="#p-cab-out-5">ШКЗ-05</a><a href="#p-cab-out-6">ШКЗ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКЗ-01(SGP-1)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-out-2"><summary><span class="t">ШКЗ-02(SGP-2)</span><span class="pp">1 460,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_out.jpg" alt="ШКЗ-02(SGP-2)" loading="lazy"></div><div>
+<p>Колекторна шафа для зовнішнього (накладного) монтажу. Корпус повністю пофарбований.</p><div class="price">1 460,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>620 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>8</dd><dt>Вага</dt><dd>6,60 кг</dd><dt>Виконання</dt><dd>Зовнішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-out-0">ШКЗ-00</a><a href="#p-cab-out-1">ШКЗ-01</a><a href="#p-cab-out-2" class=cur>ШКЗ-02</a><a href="#p-cab-out-3">ШКЗ-03</a><a href="#p-cab-out-4">ШКЗ-04</a><a href="#p-cab-out-5">ШКЗ-05</a><a href="#p-cab-out-6">ШКЗ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКЗ-02(SGP-2)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-out-3"><summary><span class="t">ШКЗ-03(SGP-3)</span><span class="pp">1 600,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_out.jpg" alt="ШКЗ-03(SGP-3)" loading="lazy"></div><div>
+<p>Колекторна шафа для зовнішнього (накладного) монтажу. Корпус повністю пофарбований.</p><div class="price">1 600,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>770 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>10</dd><dt>Вага</dt><dd>7,60 кг</dd><dt>Виконання</dt><dd>Зовнішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-out-0">ШКЗ-00</a><a href="#p-cab-out-1">ШКЗ-01</a><a href="#p-cab-out-2">ШКЗ-02</a><a href="#p-cab-out-3" class=cur>ШКЗ-03</a><a href="#p-cab-out-4">ШКЗ-04</a><a href="#p-cab-out-5">ШКЗ-05</a><a href="#p-cab-out-6">ШКЗ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКЗ-03(SGP-3)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-out-4"><summary><span class="t">ШКЗ-04(SGP-4)</span><span class="pp">1 700,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_out.jpg" alt="ШКЗ-04(SGP-4)" loading="lazy"></div><div>
+<p>Колекторна шафа для зовнішнього (накладного) монтажу. Корпус повністю пофарбований.</p><div class="price">1 700,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>850 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>12</dd><dt>Вага</dt><dd>8,30 кг</dd><dt>Виконання</dt><dd>Зовнішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-out-0">ШКЗ-00</a><a href="#p-cab-out-1">ШКЗ-01</a><a href="#p-cab-out-2">ШКЗ-02</a><a href="#p-cab-out-3">ШКЗ-03</a><a href="#p-cab-out-4" class=cur>ШКЗ-04</a><a href="#p-cab-out-5">ШКЗ-05</a><a href="#p-cab-out-6">ШКЗ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКЗ-04(SGP-4)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-out-5"><summary><span class="t">ШКЗ-05(SGP-5)</span><span class="pp">1 870,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_out.jpg" alt="ШКЗ-05(SGP-5)" loading="lazy"></div><div>
+<p>Колекторна шафа для зовнішнього (накладного) монтажу. Корпус повністю пофарбований.</p><div class="price">1 870,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>1020 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>14</dd><dt>Вага</dt><dd>10,00 кг</dd><dt>Виконання</dt><dd>Зовнішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-out-0">ШКЗ-00</a><a href="#p-cab-out-1">ШКЗ-01</a><a href="#p-cab-out-2">ШКЗ-02</a><a href="#p-cab-out-3">ШКЗ-03</a><a href="#p-cab-out-4">ШКЗ-04</a><a href="#p-cab-out-5" class=cur>ШКЗ-05</a><a href="#p-cab-out-6">ШКЗ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКЗ-05(SGP-5)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-out-6"><summary><span class="t">ШКЗ-06(SGP-6)</span><span class="pp">2 000,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_out.jpg" alt="ШКЗ-06(SGP-6)" loading="lazy"></div><div>
+<p>Колекторна шафа для зовнішнього (накладного) монтажу. Корпус повністю пофарбований.</p><div class="price">2 000,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>1195 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>16</dd><dt>Вага</dt><dd>12,00 кг</dd><dt>Виконання</dt><dd>Зовнішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-out-0">ШКЗ-00</a><a href="#p-cab-out-1">ШКЗ-01</a><a href="#p-cab-out-2">ШКЗ-02</a><a href="#p-cab-out-3">ШКЗ-03</a><a href="#p-cab-out-4">ШКЗ-04</a><a href="#p-cab-out-5">ШКЗ-05</a><a href="#p-cab-out-6" class=cur>ШКЗ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКЗ-06(SGP-6)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section><section class="cat" id="cab-in"><div class="wrap"><div class="cat-head"><div class="num">08</div><div><h2>Шафи колекторні для внутрішнього монтажу</h2><p>Внутрішній (прихований) монтаж. Задня частина — оцинковка, передня — біла.</p></div></div><div class="gallery one"><figure class="shot"><div class="ph"><img src="images/cab_in.jpg" alt="Шафа колекторна внутрішня" loading="lazy"></div><figcaption>Шафа колекторна внутрішня</figcaption></figure></div><div class="tablebox"><table><thead><tr><th>№</th><th></th><th>Назва</th><th>Розмір (ШхВхГ), мм</th><th class="r">К-сть виходів</th><th class="r">Вага, кг</th><th class="r">Ціна без ПДВ, грн</th><th></th></tr></thead><tbody><tr data-c="cab-in" data-i="0"><td class="idx">1</td><td class="th"><div class="thumb"><img src="images/cab_in.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКВ-00(SGP-0)</td><td class="r" data-l="Розмір, мм">340 × 580 × 110</td><td class="r" data-l="Виходів">4</td><td class="r" data-l="Вага">4,50 кг</td><td class="r pr">915,00 <small>грн</small></td><td class="more"><a href="#p-cab-in-0">Детальніше ›</a></td></tr><tr data-c="cab-in" data-i="1"><td class="idx">2</td><td class="th"><div class="thumb"><img src="images/cab_in.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКВ-01(SGP-1)</td><td class="r" data-l="Розмір, мм">440 × 580 × 110</td><td class="r" data-l="Виходів">6</td><td class="r" data-l="Вага">5,10 кг</td><td class="r pr">1 100,00 <small>грн</small></td><td class="more"><a href="#p-cab-in-1">Детальніше ›</a></td></tr><tr data-c="cab-in" data-i="2"><td class="idx">3</td><td class="th"><div class="thumb"><img src="images/cab_in.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКВ-02(SGP-2)</td><td class="r" data-l="Розмір, мм">570 × 580 × 110</td><td class="r" data-l="Виходів">8</td><td class="r" data-l="Вага">6,50 кг</td><td class="r pr">1 240,00 <small>грн</small></td><td class="more"><a href="#p-cab-in-2">Детальніше ›</a></td></tr><tr data-c="cab-in" data-i="3"><td class="idx">4</td><td class="th"><div class="thumb"><img src="images/cab_in.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКВ-03(SGP-3)</td><td class="r" data-l="Розмір, мм">720 × 580 × 110</td><td class="r" data-l="Виходів">10</td><td class="r" data-l="Вага">7,40 кг</td><td class="r pr">1 380,00 <small>грн</small></td><td class="more"><a href="#p-cab-in-3">Детальніше ›</a></td></tr><tr data-c="cab-in" data-i="4"><td class="idx">5</td><td class="th"><div class="thumb"><img src="images/cab_in.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКВ-04(SGP-4)</td><td class="r" data-l="Розмір, мм">800 × 580 × 110</td><td class="r" data-l="Виходів">12</td><td class="r" data-l="Вага">8,00 кг</td><td class="r pr">1 490,00 <small>грн</small></td><td class="more"><a href="#p-cab-in-4">Детальніше ›</a></td></tr><tr data-c="cab-in" data-i="5"><td class="idx">6</td><td class="th"><div class="thumb"><img src="images/cab_in.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКВ-05(SGP-5)</td><td class="r" data-l="Розмір, мм">970 × 580 × 110</td><td class="r" data-l="Виходів">14</td><td class="r" data-l="Вага">9,30 кг</td><td class="r pr">1 700,00 <small>грн</small></td><td class="more"><a href="#p-cab-in-5">Детальніше ›</a></td></tr><tr data-c="cab-in" data-i="6"><td class="idx">7</td><td class="th"><div class="thumb"><img src="images/cab_in.jpg" alt="" loading="lazy"></div></td><td class="nm">ШКВ-06(SGP-6)</td><td class="r" data-l="Розмір, мм">1145 × 580 × 110</td><td class="r" data-l="Виходів">16</td><td class="r" data-l="Вага">11,30 кг</td><td class="r pr">1 820,00 <small>грн</small></td><td class="more"><a href="#p-cab-in-6">Детальніше ›</a></td></tr></tbody></table><div class="vat">Ціни вказано без ПДВ.</div></div><div class="descs"><h3>Опис товарів</h3><p>Натисніть на потрібну позицію, щоб побачити опис, розмір, ціну та розмірну сітку.</p><details class="p" id="p-cab-in-0"><summary><span class="t">ШКВ-00(SGP-0)</span><span class="pp">915,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_in.jpg" alt="ШКВ-00(SGP-0)" loading="lazy"></div><div>
+<p>Колекторна шафа для внутрішнього (прихованого) монтажу. Задня частина — оцинковка, передня — біла.</p><div class="price">915,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>340 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>4</dd><dt>Вага</dt><dd>4,50 кг</dd><dt>Виконання</dt><dd>Внутрішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-in-0" class=cur>ШКВ-00</a><a href="#p-cab-in-1">ШКВ-01</a><a href="#p-cab-in-2">ШКВ-02</a><a href="#p-cab-in-3">ШКВ-03</a><a href="#p-cab-in-4">ШКВ-04</a><a href="#p-cab-in-5">ШКВ-05</a><a href="#p-cab-in-6">ШКВ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКВ-00(SGP-0)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-in-1"><summary><span class="t">ШКВ-01(SGP-1)</span><span class="pp">1 100,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_in.jpg" alt="ШКВ-01(SGP-1)" loading="lazy"></div><div>
+<p>Колекторна шафа для внутрішнього (прихованого) монтажу. Задня частина — оцинковка, передня — біла.</p><div class="price">1 100,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>440 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>6</dd><dt>Вага</dt><dd>5,10 кг</dd><dt>Виконання</dt><dd>Внутрішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-in-0">ШКВ-00</a><a href="#p-cab-in-1" class=cur>ШКВ-01</a><a href="#p-cab-in-2">ШКВ-02</a><a href="#p-cab-in-3">ШКВ-03</a><a href="#p-cab-in-4">ШКВ-04</a><a href="#p-cab-in-5">ШКВ-05</a><a href="#p-cab-in-6">ШКВ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКВ-01(SGP-1)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-in-2"><summary><span class="t">ШКВ-02(SGP-2)</span><span class="pp">1 240,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_in.jpg" alt="ШКВ-02(SGP-2)" loading="lazy"></div><div>
+<p>Колекторна шафа для внутрішнього (прихованого) монтажу. Задня частина — оцинковка, передня — біла.</p><div class="price">1 240,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>570 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>8</dd><dt>Вага</dt><dd>6,50 кг</dd><dt>Виконання</dt><dd>Внутрішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-in-0">ШКВ-00</a><a href="#p-cab-in-1">ШКВ-01</a><a href="#p-cab-in-2" class=cur>ШКВ-02</a><a href="#p-cab-in-3">ШКВ-03</a><a href="#p-cab-in-4">ШКВ-04</a><a href="#p-cab-in-5">ШКВ-05</a><a href="#p-cab-in-6">ШКВ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКВ-02(SGP-2)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-in-3"><summary><span class="t">ШКВ-03(SGP-3)</span><span class="pp">1 380,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_in.jpg" alt="ШКВ-03(SGP-3)" loading="lazy"></div><div>
+<p>Колекторна шафа для внутрішнього (прихованого) монтажу. Задня частина — оцинковка, передня — біла.</p><div class="price">1 380,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>720 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>10</dd><dt>Вага</dt><dd>7,40 кг</dd><dt>Виконання</dt><dd>Внутрішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-in-0">ШКВ-00</a><a href="#p-cab-in-1">ШКВ-01</a><a href="#p-cab-in-2">ШКВ-02</a><a href="#p-cab-in-3" class=cur>ШКВ-03</a><a href="#p-cab-in-4">ШКВ-04</a><a href="#p-cab-in-5">ШКВ-05</a><a href="#p-cab-in-6">ШКВ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКВ-03(SGP-3)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-in-4"><summary><span class="t">ШКВ-04(SGP-4)</span><span class="pp">1 490,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_in.jpg" alt="ШКВ-04(SGP-4)" loading="lazy"></div><div>
+<p>Колекторна шафа для внутрішнього (прихованого) монтажу. Задня частина — оцинковка, передня — біла.</p><div class="price">1 490,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>800 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>12</dd><dt>Вага</dt><dd>8,00 кг</dd><dt>Виконання</dt><dd>Внутрішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-in-0">ШКВ-00</a><a href="#p-cab-in-1">ШКВ-01</a><a href="#p-cab-in-2">ШКВ-02</a><a href="#p-cab-in-3">ШКВ-03</a><a href="#p-cab-in-4" class=cur>ШКВ-04</a><a href="#p-cab-in-5">ШКВ-05</a><a href="#p-cab-in-6">ШКВ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКВ-04(SGP-4)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-in-5"><summary><span class="t">ШКВ-05(SGP-5)</span><span class="pp">1 700,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_in.jpg" alt="ШКВ-05(SGP-5)" loading="lazy"></div><div>
+<p>Колекторна шафа для внутрішнього (прихованого) монтажу. Задня частина — оцинковка, передня — біла.</p><div class="price">1 700,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>970 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>14</dd><dt>Вага</dt><dd>9,30 кг</dd><dt>Виконання</dt><dd>Внутрішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-in-0">ШКВ-00</a><a href="#p-cab-in-1">ШКВ-01</a><a href="#p-cab-in-2">ШКВ-02</a><a href="#p-cab-in-3">ШКВ-03</a><a href="#p-cab-in-4">ШКВ-04</a><a href="#p-cab-in-5" class=cur>ШКВ-05</a><a href="#p-cab-in-6">ШКВ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКВ-05(SGP-5)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details><details class="p" id="p-cab-in-6"><summary><span class="t">ШКВ-06(SGP-6)</span><span class="pp">1 820,00 грн</span></summary>
+<div class="pbody"><div class="pi"><img src="images/cab_in.jpg" alt="ШКВ-06(SGP-6)" loading="lazy"></div><div>
+<p>Колекторна шафа для внутрішнього (прихованого) монтажу. Задня частина — оцинковка, передня — біла.</p><div class="price">1 820,00 <small>грн без ПДВ</small></div>
+<dl class="spec"><dt>Розмір (Ш×В×Г)</dt><dd>1145 × 580 × 110 мм</dd><dt>Кількість виходів</dt><dd>16</dd><dt>Вага</dt><dd>11,30 кг</dd><dt>Виконання</dt><dd>Внутрішній монтаж</dd></dl><div class="grid-t">Розмірна сітка</div><div class="sizes"><a href="#p-cab-in-0">ШКВ-00</a><a href="#p-cab-in-1">ШКВ-01</a><a href="#p-cab-in-2">ШКВ-02</a><a href="#p-cab-in-3">ШКВ-03</a><a href="#p-cab-in-4">ШКВ-04</a><a href="#p-cab-in-5">ШКВ-05</a><a href="#p-cab-in-6" class=cur>ШКВ-06</a></div>
+<div class="m-cta"><a class="c1" href="tel:+380681365607">Подзвонити</a><a class="c2" href="https://wa.me/380681365607?text=Доброго%20дня!%20Цікавить:%20ШКВ-06(SGP-6)" target="_blank" rel="noopener">WhatsApp</a><a class="c3" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a><a class="c4" href="viber://chat?number=%2B380681365607">Viber</a></div>
+</div></div></details></div></div></section></div>
+
+<section class="block steps">
+  <div class="wrap">
+    <div class="eyebrow">Як замовити</div>
+    <h2 class="sec">Три простих кроки до замовлення</h2>
+    <div class="steps-grid">
+      <div class="st"><i>1</i><b>Оберіть позиції</b><span>Перегляньте каталог, відкрийте потрібний товар і дізнайтесь розмір, фасування та ціну.</span></div>
+      <div class="st"><i>2</i><b>Напишіть менеджеру</b><span>Зателефонуйте або напишіть у Viber, Telegram чи WhatsApp — менеджер допоможе підібрати кріплення.</span></div>
+      <div class="st"><i>3</i><b>Узгодьте замовлення</b><span>Підтвердіть кількість та умови — і отримайте надійні кріплення від виробника.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <h2>Потрібні надійні кріплення?</h2>
+      <p>25 років виробляємо кріплення для водопостачання, каналізації, радіаторів та колекторних шаф. Зв’яжіться з менеджером — підберемо під ваш об’єкт.</p>
+    </div>
+    <div class="cta-btns">
+      <a class="btn gold" href="tel:+380681365607">☎ +38 (068) 136-56-07</a>
+      <a class="b2 vb" href="viber://chat?number=%2B380681365607">Viber</a>
+      <a class="b2 tg" href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a>
+      <a class="b2 wa" href="https://wa.me/380681365607" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer id="contacts">
+  <div class="wrap">
+    <div class="people">
+      <div class="person">
+        <small>Директор компанії</small>
+        <h3>Руслан Мирославович</h3>
+        <a href="tel:+380986105233">+38 (098) 610-52-33</a>
+      </div>
+      <div class="person">
+        <small>Менеджер з продажу та консультацій</small>
+        <h3>Маркіян Віталійович</h3>
+        <a href="tel:+380681365607">+38 (068) 136-56-07</a>
+        <div class="row">
+          <a href="https://wa.me/380681365607" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://t.me/+380681365607" target="_blank" rel="noopener">Telegram</a>
+          <a href="viber://chat?number=%2B380681365607">Viber</a>
+        </div>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="y">2026</span> ТОВ «Український Легіон». Усі права захищено.</span></div>
+  </div>
+</footer>
+
+<aside class="float" aria-label="Зв’язок з менеджером">
+  <div class="lbl">Менеджер</div>
+  <a class="f-call" href="tel:+380681365607" aria-label="Подзвонити менеджеру"><span>Подзвонити</span>
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.600 10.800c1.400 2.800 3.800 5.100 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.3 0 .7-.2 1z"/></svg></a>
+  <a class="f-wa" href="https://wa.me/380681365607" target="_blank" rel="noopener" aria-label="WhatsApp"><span>WhatsApp</span>
+    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2z"/><path fill="#25d366" transform="translate(5.500 5.500) scale(.54)" d="M6.600 10.800c1.400 2.800 3.800 5.100 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.3 0 .7-.2 1z"/></svg></a>
+  <a class="f-tg" href="https://t.me/+380681365607" target="_blank" rel="noopener" aria-label="Telegram"><span>Telegram</span>
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.500 3.500 2.700 10.800c-.8.300-.8 1.400 0 1.700l4.600 1.600 1.800 5.500c.2.600 1 .8 1.400.3l2.600-2.600 4.700 3.500c.6.400 1.400.1 1.600-.6l3-15.200c.2-.8-.6-1.500-1.400-1.200zM9.500 13.700l8.200-5.800-6.600 6.900-.3 3z"/></svg></a>
+  <a class="f-vb" href="viber://chat?number=%2B380681365607" aria-label="Viber"><span>Viber</span>
+    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-6l-5 4v-4H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/><path fill="#7360f2" transform="translate(5.800 4.800) scale(.5)" d="M6.600 10.800c1.400 2.800 3.800 5.100 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.3 0 .7-.2 1z"/></svg></a>
+</aside>
+
+<script>
+function openP(id){var d=document.getElementById(id);if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'start'})},30)}}
+window.addEventListener('hashchange',function(){openP(location.hash.slice(1))});
+if(location.hash)openP(location.hash.slice(1));
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
